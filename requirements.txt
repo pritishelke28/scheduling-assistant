@@ -1,0 +1,9 @@
+streamlit>=1.38
+langgraph>=0.2.28
+langgraph-checkpoint-sqlite>=1.0.0
+langchain-core>=0.3.0
+langchain-anthropic>=0.2.0
+requests>=2.31
+python-dotenv>=1.0.0
+langchain
+langchain-openai

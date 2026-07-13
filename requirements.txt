@@ -7,3 +7,6 @@ requests>=2.31
 python-dotenv>=1.0.0
 langchain
 langchain-openai
+streamlit
+langchain-google-genai
+langchain-core
